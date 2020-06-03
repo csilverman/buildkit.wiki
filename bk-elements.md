@@ -9,4 +9,4 @@ This page needs more work.
 ## Default classes
 
 * `$bke--default-padding` - _em value_. This determines the padding around narrow-width figures. 1em by default.
-* `$bke--fullsize-selector` - _string_. Write as `'.size-full'`, or whatever. Necessary to boost the specificity.
+* `$bke--fullsize-selector` - _string_. Write as `'.size-full'`, or whatever. Necessary to boost the specificity. (needs further documenting)
